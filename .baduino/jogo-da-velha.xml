@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model name="jogo-da-velha">
+    <baduino>C:\Users\giova\workspace\jogo-da-velha\.baduino</baduino>
+    <classes>
+        <class>main.TicTacToe</class>
+        <class>test.TicTacToeTest</class>
+    </classes>
+    <classes-path>C:\Users\giova\workspace\jogo-da-velha\bin</classes-path>
+    <coverage-bin>C:\Users\giova\workspace\jogo-da-velha\.baduino\coverage.ser</coverage-bin>
+    <coverage-xml>C:\Users\giova\workspace\jogo-da-velha\.baduino\coverage.xml</coverage-xml>
+    <location>C:\Users\giova\workspace\jogo-da-velha</location>
+    <path>C:\Users\giova\workspace\jogo-da-velha\.baduino\jogo-da-velha.xml</path>
+</model>
